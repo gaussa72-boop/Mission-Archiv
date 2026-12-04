@@ -24,6 +24,8 @@ def init_db():
             created_at TEXT NOT NULL
         )""")
 
+init_db()
+
 @app.get("/")
 def home():
     return render_template("index.html")
