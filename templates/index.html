@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="MISSION – das unabhängige Blog-, Ideen- und Missionsarchiv von Ate Rea.">
+  <title>MISSION — Archiv der Ideen</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/">MISSION<span> / ARCHIV</span></a><nav><a href="#journal">Journal</a><a href="#archiv">Archiv</a><a href="#mission-ki">MISSION KI</a></nav><span class="status"><i></i> REDAKTIONELLER MODUS</span></header>
+<main>
+<section class="hero">
+  <div class="eyebrow">ATE REA · CHRONIKEN · IDEEN · ZUKUNFT</div>
+  <h1>Gedanken werden<br><em>Missionen.</em></h1>
+  <p class="lead">Ein digitales Journal für Geschichten, Entdeckungen, Technologie und die Fragen hinter dem Horizont.</p>
+  <div class="hero-actions"><a class="primary" href="#journal">Journal öffnen <b>↗</b></a><a class="quiet" href="#mission-ki">Mit MISSION sprechen</a></div>
+  <div class="orb orb-a"></div><div class="orb orb-b"></div>
+  <div class="hero-foot"><span>UNABHÄNGIGES AUTORENARCHIV</span><span>EST. 2026</span></div>
+</section>
+<section class="intro-grid">
+  <div><div class="eyebrow">DAS PRINZIP</div><h2>Ein Ort für das<br>Unfertige und das<br>Unvergessliche.</h2></div>
+  <p>Hier entstehen Blogbeiträge, Chroniken und Forschungsnotizen. Jeder Text erhält eine Rohfassung und eine redigierte Fassung. Quellenlage und Status bleiben sichtbar – damit Inspiration und überprüfbares Wissen nicht verwechselt werden.</p>
+</section>
+<section id="journal" class="section">
+  <div class="section-head"><div><div class="eyebrow">01 / JOURNAL</div><h2>Aus dem Archiv</h2></div><span class="muted">NEUE BEITRÄGE ERSCHEINEN NACH PRÜFUNG</span></div>
+  <div id="posts" class="posts"><article class="post-card feature"><div class="post-meta">AUFTAKT · EDITORIAL</div><h3>Das Archiv beginnt mit einer Frage</h3><p>Welche Ideen verdienen es, bewahrt, geprüft und weitergedacht zu werden?</p><span class="tag">MISSION STATEMENT</span></article></div>
+</section>
+<section id="archiv" class="section archive">
+  <div class="eyebrow">02 / THEMENWELTEN</div><h2>Ein Archiv. Viele Perspektiven.</h2>
+  <div class="topic-grid">
+    <article><span>01</span><h3>Ate Rea</h3><p>Erzählungen, Chroniken und fiktionale Welten.</p></article>
+    <article><span>02</span><h3>Technologie</h3><p>KI, Software, digitale Systeme und Zukunftsideen.</p></article>
+    <article><span>03</span><h3>Quantenformel</h3><p>Modelle, Gedankenexperimente und klar markierte Hypothesen.</p></article>
+    <article><span>04</span><h3>Cosmican</h3><p>Kosmos, Kultur, Philosophie und kreative Essays.</p></article>
+  </div>
+</section>
+<section id="mission-ki" class="section ai-section">
+  <div class="ai-copy"><div class="eyebrow">03 / REDAKTIONELLE INTELLIGENZ</div><h2>Deine Partnerin<br>im Schreibprozess.</h2><p>MISSION unterstützt beim Entwickeln, Strukturieren und Überarbeiten. Sie kennzeichnet offene Quellenfragen und hält Fakten, Hypothesen und Fiktion auseinander. Die letzte redaktionelle Entscheidung bleibt bei dir.</p><div class="ai-note"><span class="pulse"></span> MISSION · EDITORIAL AI</div></div>
+  <div class="chat">
+    <div class="chat-head"><div class="avatar">M</div><div><strong>MISSION</strong><small>Redaktionelle Assistenz</small></div><span class="online">● BEREIT</span></div>
+    <div id="chat-log" class="chat-log"><div class="bubble bot">Willkommen im Mission-Archiv. Woran möchtest du arbeiten? Ich kann Ideen strukturieren, Texte redigieren und die Einordnung vorbereiten.</div></div>
+    <form id="chat-form"><textarea id="chat-input" rows="2" placeholder="Schreibe deine Idee oder Frage …" required></textarea><button type="submit" aria-label="Senden">↑</button></form>
+    <small class="chat-foot">KI-Antworten benötigen einen serverseitig hinterlegten API-Schlüssel.</small>
+  </div>
+</section>
+<section class="section compose">
+  <div><div class="eyebrow">04 / NEUER BEITRAG</div><h2>Eine Idee festhalten.</h2><p class="muted">Beiträge werden zunächst privat als Entwurf im Archiv gespeichert.</p></div>
+  <form id="post-form" class="editor">
+    <label>Titel<input name="title" placeholder="Titel des Beitrags" required></label>
+    <label>Kategorie<select name="category"><option>Ate Rea</option><option>Cosmican</option><option>Technologie</option><option>Quantenformel</option><option>Essay / Reflexion</option></select></label>
+    <label>Rohfassung<textarea name="raw_text" rows="4" placeholder="Originalgedanke – unverändert bewahren …" required></textarea></label>
+    <label>Redigierte Fassung<textarea name="edited_text" rows="5" placeholder="Überarbeitete, lesefertige Fassung …" required></textarea></label>
+    <button class="primary" type="submit">Als Entwurf archivieren ↗</button><div id="save-status" class="muted" role="status"></div>
+  </form>
+</section>
+</main>
+<footer><a class="brand" href="/">MISSION<span> / ARCHIV</span></a><span>Ein unabhängiges Kreativ- und Wissensjournal.</span><span>© 2026</span></footer>
+<script src="/static/app.js"></script>
+</body></html>
