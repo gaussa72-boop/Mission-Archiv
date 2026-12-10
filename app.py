@@ -1,4 +1,4 @@
-import os, json, sqlite3, time
+import os, json, sqlite3, time, urllib.request, urllib.error
 from datetime import datetime, timezone
 from pathlib import Path
 from flask import Flask, jsonify, render_template, request
@@ -49,7 +49,34 @@ def save_post():
         cur = con.execute("INSERT INTO posts(title,category,status,raw_text,edited_text,evidence,created_at) VALUES(?,?,?,?,?,?,?)",
             (title,category,"Entwurf",raw,edited,"Nicht geprüft",datetime.now(timezone.utc).isoformat()))
         pid = cur.lastrowid
-    return jsonify(id=pid, message="Beitrag lokal im Missionsarchiv gespeichert.")
+    archive_url = os.getenv("ULTIMA_DATA_API_URL", "").rstrip("/")
+    archive_token = os.getenv("ULTIMA_INGEST_TOKEN", "")
+    archive_synced = False
+    if archive_url and archive_token:
+        payload = {
+            "source_system": "mission-archiv",
+            "source_id": str(pid),
+            "content_type": "article",
+            "title": title,
+            "body": edited,
+            "summary": edited[:500],
+            "site_slug": "mission-archiv",
+            "language": "de",
+            "tags": [category],
+            "metadata": {"raw_text": raw, "category": category, "evidence": "Nicht geprüft"}
+        }
+        try:
+            req = urllib.request.Request(
+                archive_url + "/api/content",
+                data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+                headers={"Content-Type": "application/json", "X-ULTIMA-INGEST-TOKEN": archive_token},
+                method="POST"
+            )
+            with urllib.request.urlopen(req, timeout=8) as response:
+                archive_synced = response.status in (200, 201)
+        except Exception:
+            app.logger.exception("Central ULTIMA archive sync failed; local draft remains saved")
+    return jsonify(id=pid, message="Beitrag lokal im Missionsarchiv gespeichert.", central_archive_synced=archive_synced)
 
 SYSTEM = """Du bist MISSION, die redaktionelle KI des Mission-Archivs. Antworte auf Deutsch.
 Hilf beim Planen, Schreiben, Redigieren und Einordnen von Blogbeiträgen. Bewahre die kreative Stimme.
