@@ -39,3 +39,10 @@ Persistente SQLite-Daten benötigen ein dauerhaftes Volume; ohne Volume können 
 5. Erst nach menschlicher Freigabe veröffentlichen.
 
 Aktuell ist dies ein Archiv- und Entwurfswerkzeug, kein fertiges öffentliches CMS mit Benutzerkonten, Rollen oder Veröffentlichungsworkflow.
+
+
+## Automatische Geschichten (GitHub Actions)
+
+Der Workflow `.github/workflows/daily-stories.yml` erstellt viermal täglich eine neue Ate-Rea-Geschichte und committet Rohfassung und redigierte Fassung getrennt unter `content/raw/` und `content/edited/`. Die geplanten UTC-Läufe entsprechen im Winter 06:00, 12:00, 18:00 und 00:00 Uhr Europe/Berlin; während der Sommerzeit verschiebt sich die lokale Uhrzeit um eine Stunde.
+
+**Einmalige Einrichtung:** In GitHub unter Settings → Secrets and variables → Actions das Repository-Secret `OPENAI_API_KEY` hinzufügen. Ohne dieses Secret bleibt der Workflow aus Sicherheitsgründen ohne KI-Aufruf und bricht mit einer klaren Meldung ab. Veröffentlichungen werden nicht automatisch vorgenommen; neue Texte bleiben Entwürfe.
