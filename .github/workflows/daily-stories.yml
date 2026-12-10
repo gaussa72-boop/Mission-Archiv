@@ -29,7 +29,6 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ULTIMA_STORY_MODEL: gpt-4.1-mini
           ULTIMA_DATA_API_URL: https://ultima-data-central.onrender.com
-          ULTIMA_INGEST_TOKEN: ${{ secrets.ULTIMA_INGEST_TOKEN }}
         run: python scripts/generate_daily_story.py
       - name: Rohfassung und redigierte Fassung committen
         env:
