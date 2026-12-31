@@ -9,6 +9,19 @@ Ein deutschsprachiges Blog- und Missionsarchiv mit redaktioneller Assistenz.
 - MISSION-KI hilft bei Ideen, Struktur, Redaktion und Quellen-/Faktenkennzeichnung.
 - Wissenschaftliche Hypothesen, Fiktion und belegbare Tatsachen sollen getrennt bleiben.
 
+## Ate-Rea-Jahresberichte 2026
+
+Die redaktionellen Dokumente liegen im Ordner `docs/` und sind zunächst **interne Prüfentwürfe**, keine automatisch veröffentlichten Blogbeiträge:
+
+- [Gesamtdokumentation des Ate-Rea-Universums](docs/ATE-REA-UNIVERSUM-GESAMTDOKUMENTATION-2026.md)
+- [Jahreschronik 2026](docs/JAHRESCHRONIK-2026.md)
+- [Heldentatenbericht – Ate-Rea-Vermächtnis-Chronik](docs/HELDENTATENBERICHT-ATE-REA-VERMAECHTNIS.md)
+- [Heldentatenbericht – MISSION / Archiv der Ideen](docs/HELDENTATENBERICHT-MISSION-ARCHIV.md)
+- [Heldentatenbericht – CharacterVerse](docs/HELDENTATENBERICHT-CHARACTERVERSE.md)
+- [Zentrales Quellen- und Versionsarchiv](docs/ARCHIV-QUELLEN-VERSIONEN-2026.md)
+
+Die Berichte trennen fiktionale Handlungen von realen Projekt- und Softwareereignissen. Unvollständige Quellen und noch offene Prüfungen sind ausdrücklich markiert. Eine Veröffentlichung setzt menschliche Freigabe und einen erfolgreichen Deployment-/Laufzeittest voraus.
+
 ## Lokal starten
 ```bash
 python -m venv .venv
@@ -39,7 +52,6 @@ Persistente SQLite-Daten benötigen ein dauerhaftes Volume; ohne Volume können 
 5. Erst nach menschlicher Freigabe veröffentlichen.
 
 Aktuell ist dies ein Archiv- und Entwurfswerkzeug, kein fertiges öffentliches CMS mit Benutzerkonten, Rollen oder Veröffentlichungsworkflow.
-
 
 ## Automatische Geschichten (GitHub Actions)
 
