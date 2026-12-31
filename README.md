@@ -17,6 +17,7 @@ Die redaktionellen Dokumente liegen im Ordner `docs/` und sind zunächst **inter
 - [Jahreschronik 2026](docs/JAHRESCHRONIK-2026.md)
 - [Heldentatenbericht – Ate-Rea-Vermächtnis-Chronik](docs/HELDENTATENBERICHT-ATE-REA-VERMAECHTNIS.md)
 - [Heldentatenbericht – MISSION / Archiv der Ideen](docs/HELDENTATENBERICHT-MISSION-ARCHIV.md)
+- [Heldentatenbericht – Meta-Wissenschaftsforum](docs/HELDENTATENBERICHT-META-WISSENSCHAFTSFORUM.md)
 - [Heldentatenbericht – CharacterVerse](docs/HELDENTATENBERICHT-CHARACTERVERSE.md)
 - [Zentrales Quellen- und Versionsarchiv](docs/ARCHIV-QUELLEN-VERSIONEN-2026.md)
 
