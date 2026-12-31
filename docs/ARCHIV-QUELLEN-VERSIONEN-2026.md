@@ -1,7 +1,7 @@
 # Zentrales Quellen- und Versionsarchiv – Ate Rea 2026
 
 **Archivstand:** 31.12.2026  
-**Dokumentversion:** 0.1  
+**Dokumentversion:** 0.2  
 **Freigabestatus:** interne Dokumentation / Entwurf
 
 ## 1. Quellenregister
@@ -16,12 +16,22 @@
 | AR-06 | [MISSION README](https://github.com/gaussa72-boop/Mission-Archiv/blob/main/README.md) | Projektbeschreibung | Redaktionsablauf, Entwurfsstatus, Quellenkennzeichnung | noch kein vollständiges öffentliches CMS |
 | AR-07 | [MISSION Backend](https://github.com/gaussa72-boop/Mission-Archiv/blob/main/app.py) | Quellcode | Speicherung von Roh-/Redigattext, Quellenstatus, optionaler ULTIMA-Sync | zentrale Synchronisierung nur bei gültiger Konfiguration und erfolgreicher Antwort |
 | AR-08 | [Ate-Rea-Projektseite](https://github.com/gaussa72-boop/Ate-Rea-/blob/main/index.html) | Website-Quelltext | Projekt-Einstiegsseite als Grundgerüst | laut Seite noch keine freigegebenen Projektinhalte |
+| AR-09 | [Meta-Wissenschaftsforum](https://github.com/gaussa72-boop/ate-rea-characterverse/blob/main/meta-wissenschaftsforum/index.html) | Website-Quelltext | Forum-Navigation und Verknüpfung mit Tageschroniken | verlinkte Artikel einzeln noch fachlich zu prüfen |
 
 ## 2. Versionshistorie dieses Berichtspakets
 
-| Version | Datum | Änderung | Status |
+| Version | Datum | Änderung | Commit |
 |---|---|---|---|
-| 0.1 | 31.12.2026 | Erstfassung: Gesamtdokumentation, Teilchronik, drei blog-/projektbezogene Berichte und Quellenregister erstellt | Entwurf; menschliche Prüfung offen |
+| 0.1 | 31.12.2026 | Erstfassung der Gesamtdokumentation, Teilchronik, drei Projektberichte und Quellenregister | [de4adbd](https://github.com/gaussa72-boop/Mission-Archiv/commit/de4adbd0a1fd2622629805c88fd640fb9d1bf19b) |
+| 0.2 | 31.12.2026 | Meta-Wissenschaftsforum als vierter redaktioneller Bereich ergänzt; README-Index aktualisiert | [de3295a](https://github.com/gaussa72-boop/Mission-Archiv/commit/de3295a96b49f0ea325df768809967e175c9777c) |
+
+Weitere Dokument-Commits der Erstfassung:
+- Gesamtdokumentation: [c2d01e9](https://github.com/gaussa72-boop/Mission-Archiv/commit/c2d01e9cf603879a65d5773aad7755d833d88338)
+- Jahreschronik: [612553c](https://github.com/gaussa72-boop/Mission-Archiv/commit/612553c36633ec125a37394252da93d59e365046)
+- Heldentatenbericht Vermächtnis: [da96848](https://github.com/gaussa72-boop/Mission-Archiv/commit/da96848e6d601b611ee107c17706bce77eee57cb)
+- Heldentatenbericht MISSION: [f1cd34f](https://github.com/gaussa72-boop/Mission-Archiv/commit/f1cd34f02f7463575cd7665399ad27ca4c529b33)
+- Heldentatenbericht CharacterVerse: [570ef9e](https://github.com/gaussa72-boop/Mission-Archiv/commit/570ef9ee3a19b14ed09c06c0b0731b1dbb2f3e01)
+- Heldentatenbericht Meta-Wissenschaftsforum: [de3295a](https://github.com/gaussa72-boop/Mission-Archiv/commit/de3295a96b49f0ea325df768809967e175c9777c)
 
 GitHub-Commits sind die maßgebliche technische Versionshistorie der Dateien. Jede spätere Änderung muss mit Commit-SHA und Datum ergänzt werden. Dieses Dokument darf nicht nachträglich so geändert werden, dass ein Entwurf wie eine bereits veröffentlichte Fassung erscheint.
 
@@ -35,6 +45,7 @@ GitHub-Commits sind die maßgebliche technische Versionshistorie der Dateien. Je
 - [ ] Vollständige Manuskriptinventur für alle Werke.
 - [ ] Vollständige Erfassung sämtlicher Chroniken 2026.
 - [ ] Einzelprüfung aller Figurenhandlungen gegen Primärkapitel.
+- [ ] Vollständige Einzelprüfung der sieben Technologieartikel und der Fachbeiträge des Meta-Wissenschaftsforums.
 - [ ] Ausführung der automatisierten Tests und Speicherung der Testprotokolle.
 - [ ] Menschliche redaktionelle Freigabe.
 - [ ] Veröffentlichung auf den jeweiligen Blogs nach Freigabe und erfolgreichem Deploy.
